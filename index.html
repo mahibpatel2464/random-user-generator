@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Random User Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+
+  <header>
+    <h2>👥 Random Users</h2>
+    <button onclick="toggleTheme()">🌙</button>
+  </header>
+
+  <div class="controls">
+    <select id="nation">
+      <option value="">All Countries</option>
+      <option value="us">USA</option>
+      <option value="in">India</option>
+      <option value="gb">UK</option>
+      <option value="au">Australia</option>
+    </select>
+
+    <button onclick="getUsers()">Generate Users</button>
+  </div>
+
+  <div id="loader">Loading...</div>
+  <div id="users"></div>
+
+  <!-- Axios CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
